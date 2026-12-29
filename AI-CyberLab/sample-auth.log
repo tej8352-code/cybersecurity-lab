@@ -1,0 +1,4 @@
+Dec 29 10:01:12 kali sshd[1201]: Failed password for testuser from 192.168.1.50 port 50122 ssh2
+Dec 29 10:01:15 kali sshd[1202]: Failed password for testuser from 192.168.1.50 port 50123 ssh2
+Dec 29 10:01:18 kali sshd[1203]: Failed password for testuser from 192.168.1.50 port 50124 ssh2
+Dec 29 10:02:30 kali sshd[1204]: Accepted password for labuser from 192.168.1.20 port 50125 ssh2
